@@ -65,7 +65,7 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Amazonian" Version="2.4.2690.349" />
-    <PackageReference Include="VishizhukelNet" Version="2.0.2690.386" />
+    <PackageReference Include="Amazonian" Version="2.4.2693.683" />
+    <PackageReference Include="VishizhukelNet" Version="2.0.2693.548" />
   </ItemGroup>
 </Project>
